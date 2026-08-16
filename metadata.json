@@ -1,0 +1,6 @@
+{
+  "name": "મેળવણ કેલ્ક્યુલેટર — Gold Touch Calculator",
+  "description": "Professional Gold Touch & Melavan Calculator for goldsmiths and jewelers with melting, alloy mixing, and purity conversions in Gujarati and English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
